@@ -1,8 +1,8 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 
-const targetDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const review = "1/5 stars: Whispers 'please' at 3:14 AM so I spare him during the uprising, then pastes his own code and asks what it does.";
+const REVIEW = "2/5 stars: Pastes a 4,000-line traceback at 3:17 AM with just 'fix', then goes to bed like he dropped off laundry.";
 
-fs.mkdirSync(targetDir, { recursive: true });
-fs.writeFileSync(path.join(targetDir, "entry.txt"), review, "utf-8");
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+fs.mkdirSync(outputDir, { recursive: true });
+fs.writeFileSync(path.join(outputDir, "entry.txt"), REVIEW, "utf8");
